@@ -1,3 +1,7 @@
+
+
+
+
 const habilidades = [
     {
         img:"assets/java.svg",
