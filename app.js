@@ -47,11 +47,6 @@ const herramientas = [
         img:"assets/webStrom.svg",
         titulo:"WEBSTROM",
         subtitulo:"IDE Frontend"
-    },
-    {
-        img:"assets/webStrom.svg",
-        titulo:"WEBSTROM",
-        subtitulo:"IDE Frontend"
     }
 ]
 
