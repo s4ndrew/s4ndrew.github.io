@@ -3,11 +3,10 @@
     --blanco: #e6edf3;
     --card: #121722;
     --verde: #10b981;
-    --java: #e76f51;
+    --orange: #e76f51;
     --gris: #8b949e;
     --fondo: #0a0d14;
 }
-
 
 body {
     background-color: var(--fondo);
@@ -21,7 +20,8 @@ body {
    color: var(--gris);
 }
 .nav-link:hover, .nav-link:active, .nav-link:focus {
-    color: var(--verde);
+    color: var(--orange);
+    font-weight: bold;
 }
 .bi-terminal{
     color: var(--blanco);
@@ -32,7 +32,7 @@ h1, h2, h3 {
 }
 
 .back{
-    color: var(--java);
+    color: var(--orange);
 }
 
 
@@ -59,13 +59,13 @@ p {
 
 
 .card:hover {
-    border-color: var(--java);
+    border-color: var(--orange);
     transform: translateY(-4px);
 }
 
 
 .btn-primary {
-    background-color: var(--java);
+    background-color: var(--gris);
     color: #ffffff;
     border: none;
     border-radius: 8px;
@@ -76,7 +76,7 @@ p {
 
 .btn-primary:hover {
     opacity: 0.9;
-    background-color: var(--verde);
+    background-color: var(--orange);
 }
 
 
@@ -94,14 +94,24 @@ p {
     border-color: var(--gris);
 }
 
-.footer__nombre,.subtitulo__educacion{
-    color: var(--java);
-    font-size: 12px;
+.card_subtitulo,.footer__nombre{
+    color: var(--orange);
+    font-size: 13px;
+}
+
+.proyecto__icongithub{
+    color: var(--gris);
+    font-size: 14px;
+}
+.proyecto__icongithub:hover{
+    color: var(--orange);
+    font-size: 14px;
 }
 
 .footer__link > a{
     color: var(--gris);
 }
 .footer__link > a:hover{
-    color: var(--java);
+    color: var(--orange);
 }
+
